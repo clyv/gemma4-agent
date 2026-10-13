@@ -1,0 +1,4 @@
+# Phase 0 smoke test: two quick public tasks from different repos.
+# Both finished in under 3 minutes in notebook 6a91150c; fastapi_14077 resolved there.
+fastapi_14077
+rich_3052

@@ -1,0 +1,3 @@
+# Keep LF everywhere so bundle bytes, and their content hashes, match on every OS.
+* text=auto eol=lf
+*.safetensors binary
