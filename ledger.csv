@@ -1,3 +1,4 @@
 run,date,bundle,content_sha,change,task_set,n_tasks,resolved,mean_s_per_task,p95_s_per_task,projected_h,lb_score,status,notes
 0,,R0,87a5f0f4973c,none (reference),smoke,2,,,,,,planned,Phase 0 smoke test of the eval notebook
 1,2026-10-13,R0,87a5f0f4973c,none (reference),public LB,,,,,,0.18,scored,Kaggle attempt1_r0 public score 0.18
+2,2026-10-14,R0,87a5f0f4973c,none (reference),smoke,2,1,188,264.4,8.09,,smoke ok; 2 tasks; vllm start 405s
