@@ -4,3 +4,4 @@ run,date,bundle,content_sha,change,task_set,n_tasks,resolved,mean_s_per_task,p95
 2,2026-10-14,R0,87a5f0f4973c,none (reference),smoke,2,1,188,264.4,8.09,,smoke ok; 2 tasks; vllm start 405s
 3,2026-10-15,R0,87a5f0f4973c,none (reference),dev,20,5,254.9,359.6,10.87,,scored,5/20 resolved; 13 right file wrong fix; 2 wrong file; 1 hit budget; 6 first edit after call 12; 6 patches with stray repro files
 4,2026-10-15,E1,0630ccd8ba58,pre-submit check added to prompt (step 4),dev,20,,,,,,planned,parent R0; compares against run 3
+5,2026-10-15,E1,0630ccd8ba58,pre-submit check added to prompt,dev,20,4,267.7,417.5,11.4,,scored,4/20 resolved vs R0 5/20; slower; 1 no_patch; stray repro files still in 6 patches
