@@ -9,3 +9,5 @@ run,date,bundle,content_sha,change,task_set,n_tasks,resolved,mean_s_per_task,p95
 7,2026-10-15,E2,a0a3b6547196,first edit required by call 16 instead of 12,dev,20,5,260.0,474.3,11.08,,scored,5/20 resolved same tasks as R0; slower; 1 hit budget; 4 patches with stray repro files
 8,2026-10-16,E3,a2bac46b035b,"thinking_budget 8192, max_output_tokens 16384",dev,20,5,266,485,11.34,,done,"E3_dev_1016_0711; same 5 tasks as E2; no gain; new crash on fastapi_14583"
 9,,E4,b5fb3351bffd,E2 + timeout_seconds 120,dev,,,,,,,planned,next test
+10,2026-10-16,E4,b5fb3351bffd,E2 + timeout_seconds 120,dev,20,5,273,440,11.61,,done,"E4_dev_1016_0942; same 5 tasks as E2; slower; no gain"
+11,,E5,02f116f2e709,E2 + agent time limit 5 min (config and prompt),dev,,,,,,,planned,next test
