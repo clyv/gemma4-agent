@@ -6,3 +6,4 @@ run,date,bundle,content_sha,change,task_set,n_tasks,resolved,mean_s_per_task,p95
 4,2026-10-15,E1,0630ccd8ba58,pre-submit check added to prompt (step 4),dev,20,,,,,,planned,parent R0; compares against run 3
 5,2026-10-15,E1,0630ccd8ba58,pre-submit check added to prompt,dev,20,4,267.7,417.5,11.4,,scored,4/20 resolved vs R0 5/20; slower; 1 no_patch; stray repro files still in 6 patches
 6,2026-10-15,E2,a0a3b6547196,first edit required by call 16 instead of 12,dev,20,,,,,,planned,parent R0; compares against run 3
+7,2026-10-15,E2,a0a3b6547196,first edit required by call 16 instead of 12,dev,20,5,260.0,474.3,11.08,,scored,5/20 resolved same tasks as R0; slower; 1 hit budget; 4 patches with stray repro files
