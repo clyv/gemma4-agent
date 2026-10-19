@@ -10,4 +10,4 @@ run,date,bundle,content_sha,change,task_set,n_tasks,resolved,mean_s_per_task,p95
 8,2026-10-16,E3,a2bac46b035b,"thinking_budget 8192, max_output_tokens 16384",dev,20,5,266,485,11.34,,done,"E3_dev_1016_0711; same 5 tasks as E2; no gain; new crash on fastapi_14583"
 9,,E4,b5fb3351bffd,E2 + timeout_seconds 120,dev,,,,,,,planned,next test
 10,2026-10-16,E4,b5fb3351bffd,E2 + timeout_seconds 120,dev,20,5,273,440,11.61,,done,"E4_dev_1016_0942; same 5 tasks as E2; slower; no gain"
-11,,E5,02f116f2e709,E2 + agent time limit 5 min (config and prompt),dev,,,,,,,planned,next test
+11,2026-10-19,E5,02f116f2e709,E2 + agent time limit 5 min (config and prompt),dev,20,5,243,325,10.39,,done,"E5_dev_1019_0303; same 5 tasks as E2; 5 runs cut at 5 min; under 11h cap"
